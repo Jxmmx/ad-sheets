@@ -1,0 +1,16 @@
+AD SHEET T00329  (format 2, read 2026-12-14 by code from the ECMS guest copy)
+OWNER: PTC  |  Pennsylvania Turnpike Commission
+TITLE: Design Services for Milepost 49 to 53 Total Reconstruction
+SERVICE: CONSTRUCTABILITY  |  TYPE: Open End  |  SOI DUE: 12/22/2026
+NOT A CI OR CM AD: the title does not read as construction inspection or construction management.
+DESIGN-BUILD: no
+PROJECTS:
+  Project | Allegheny County | mileposts 48.8 to 53.3 | SR 2086 | DESIGNER not stated in the ad
+DESIGN AGREEMENTS: none named in the ad.
+SEARCH LIST. Search each term as an exact phrase, in file names and file contents.
+  C mileposts (a hit counts only inside a Turnpike job): "MP 48"  "Milepost 48"  "MP 49"  "Milepost 49"  "MP 50"  "Milepost 50"  "MP 51"  "Milepost 51"  "MP 52"  "Milepost 52"  "MP 53"  "Milepost 53"  "48.8"  "53.3"  "49.03"  "51.99"
+  D names (weak: counts only if the same file or job folder also has an A, B or C term, or the ad has no A/B/C project number): "SR 2086"
+READER NOTE: This ad has no Part lines. One project was made from the Services text. Check it.
+READER NOTE: No designer line was found in the ad. Who designed the project is not known from the ad.
+NOT SEARCHED: "T00329" itself. Files named with it are the bidder's own pursuit of this ad, not earlier work.
+END OF SHEET

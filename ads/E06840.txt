@@ -1,0 +1,18 @@
+AD SHEET E06840  (format 2, read 2026-12-14 by code from the ECMS guest copy)
+OWNER: PennDOT  |  Engineering District 5-0
+TITLE: RATS Rapid Deployment Projects
+SERVICE: CI  |  TYPE: Project Specific  |  SOI DUE: 01/21/2027
+DESIGN-BUILD: no
+PROJECTS:
+  Part 1 | Berks County | SR 183 section RDP | MPMS 124469 | DESIGNED in-house by the owner
+  Part 2 | Berks County | SR 422 section RDP | MPMS 124465 | DESIGNED in-house by the owner
+  Part 3 | Berks County | SR 2023 section RDP | MPMS 124475 | DESIGNED in-house by the owner
+  Part 4 | Berks County | SR 61 section RDP | MPMS 124467 | Muhlenburg Township | DESIGNED in-house by the owner
+DESIGN AGREEMENTS: none named in the ad.
+DESIGNER LINE IN THE AD: "Design work for these projects was performed in-house."
+SEARCH LIST. Search each term as an exact phrase, in file names and file contents.
+  A numbers (a hit ties a file to this ad): "124469"  "124465"  "124475"  "124467"
+  B route-section (same strength as A): "0183-RDP"  "0183/RDP"  "183-RDP"  "0422-RDP"  "0422/RDP"  "422-RDP"  "2023-RDP"  "2023/RDP"  "0061-RDP"  "0061/RDP"  "61-RDP"
+  D names (weak: counts only if the same file or job folder also has an A, B or C term, or the ad has no A/B/C project number): "Muhlenburg Township"
+NOT SEARCHED: "E06840" itself. Files named with it are the bidder's own pursuit of this ad, not earlier work.
+END OF SHEET

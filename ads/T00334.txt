@@ -1,0 +1,17 @@
+AD SHEET T00334  (format 2, read 2026-12-14 by code from the ECMS guest copy)
+OWNER: PTC  |  Pennsylvania Turnpike Commission
+TITLE: Construction Management for Roadway and Bridge Reconstruction from MP 316.19 to MP 319.44
+SERVICE: CI + CM + CONSTRUCTABILITY + SURVEY  |  TYPE: Open End  |  SOI DUE: 12/17/2026
+DESIGN-BUILD: no
+PROJECTS:
+  Project | Chester County | mileposts 316.19 to 319.44 | Charlestown Township | DESIGNED by a designer the ad does not name
+DESIGN AGREEMENTS: none named in the ad.
+DESIGNER LINE IN THE AD: "Note that the designer will be retained under their existing agreement with the Commission to provide consultation during construction."
+SEARCH LIST. Search each term as an exact phrase, in file names and file contents.
+  C mileposts (a hit counts only inside a Turnpike job): "MP 316"  "Milepost 316"  "MP 317"  "Milepost 317"  "MP 318"  "Milepost 318"  "MP 319"  "Milepost 319"  "316.19"  "319.44"
+  D names (weak: counts only if the same file or job folder also has an A, B or C term, or the ad has no A/B/C project number): "Charlestown Township"
+READER NOTE: This ad has no Part lines. One project was made from the Services text. Check it.
+READER NOTE: The ad mentions a designer but does not name one.
+AD CONFLICT WORDING: "A consultant cannot be given the opportunity to provide work and services which may result in the consultant's reviewing or having contractual control over the review of its own work and services."
+NOT SEARCHED: "T00334" itself. Files named with it are the bidder's own pursuit of this ad, not earlier work.
+END OF SHEET
