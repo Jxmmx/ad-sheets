@@ -1,0 +1,14 @@
+AD SHEET T00336  (format 2, read 2026-12-14 by code from the ECMS guest copy)
+OWNER: PTC  |  Pennsylvania Turnpike Commission
+TITLE: In-Depth Inspection of the Allegheny, Tuscarora, Kittatinny, Blue Mountain and Lehigh Tunnels 27-28
+SERVICE: CI  |  TYPE: Open End  |  SOI DUE: 12/22/2026
+NOT A CI OR CM AD: the title does not read as construction inspection or construction management.
+DESIGN-BUILD: no
+PROJECTS: none named. Open-end ad: projects come later by work order.
+DESIGN AGREEMENTS: none named in the ad.
+SEARCH LIST. Search each term as an exact phrase, in file names and file contents. Nothing to search: the ad names no project.
+READER NOTE: This ad has no Part lines. One project was made from the Services text. Check it.
+READER NOTE: Turnpike ad with no milepost found. Add the milepost range by hand.
+READER NOTE: No designer line was found in the ad. Who designed the project is not known from the ad.
+NOT SEARCHED: "T00336" itself. Files named with it are the bidder's own pursuit of this ad, not earlier work.
+END OF SHEET
