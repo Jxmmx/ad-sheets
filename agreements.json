@@ -27061,6 +27061,13 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
+"E05958": {
+"executed": "12/14/2026",
+"org": "Engineering District 4-0",
+"prime": "Reuther & Bowen, P.C.",
+"status": "Executed",
+"type": "Legal Agreement PS"
+},
 "E05960": {
 "executed": "04/04/2024",
 "org": "Engineering District 10-0",
@@ -31499,6 +31506,13 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
+"E06676": {
+"executed": "12/14/2026",
+"org": "Engineering District 5-0",
+"prime": "P. Joseph Lehman, Inc., Consulting Engineers",
+"status": "Executed",
+"type": "Legal Agreement PS"
+},
 "E06684": {
 "executed": "08/17/2026",
 "org": "Engineering District 8-0",
@@ -31737,6 +31751,13 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
+"E06777": {
+"executed": "12/14/2026",
+"org": "Engineering District 11-0",
+"prime": "Michael Baker International, Inc.",
+"status": "Executed",
+"type": "Legal Agreement OE"
+},
 "E06782": {
 "executed": "11/17/2026",
 "org": "Engineering District 10-0",
@@ -31776,6 +31797,13 @@
 "executed": "11/10/2026",
 "org": "Bureau of Public Transportation",
 "prime": "Whitehouse Group, Inc.",
+"status": "Executed",
+"type": "Legal Agreement OE"
+},
+"E06808": {
+"executed": "12/14/2026",
+"org": "Engineering District 9-0",
+"prime": "SAI Consulting Engineers, Inc.",
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
@@ -37155,5 +37183,5 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"_read": "2026-12-14"
+"_read": "2026-12-15"
 }
