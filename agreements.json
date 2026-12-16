@@ -27068,6 +27068,13 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
+"E05959": {
+"executed": "12/15/2026",
+"org": "Engineering District 4-0",
+"prime": "LaBella Associates, P.C.",
+"status": "Executed",
+"type": "Legal Agreement PS"
+},
 "E05960": {
 "executed": "04/04/2024",
 "org": "Engineering District 10-0",
@@ -31804,6 +31811,13 @@
 "executed": "12/14/2026",
 "org": "Engineering District 9-0",
 "prime": "SAI Consulting Engineers, Inc.",
+"status": "Executed",
+"type": "Legal Agreement OE"
+},
+"E06822": {
+"executed": "12/15/2026",
+"org": "Bureau of Public Transportation",
+"prime": "Michael Baker International, Inc.",
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
@@ -37183,5 +37197,5 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"_read": "2026-12-15"
+"_read": "2026-12-16"
 }
