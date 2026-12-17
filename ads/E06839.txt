@@ -1,4 +1,4 @@
-AD SHEET E06839  (format 2, read 2026-12-14 by code from the ECMS guest copy)
+AD SHEET E06839  (format 2, read 2026-12-17 by code from the ECMS guest copy)
 OWNER: PennDOT  |  Engineering District 5-0
 TITLE: LVTS Rapid Deployment Projects
 SERVICE: CI  |  TYPE: Project Specific  |  SOI DUE: 12/17/2026

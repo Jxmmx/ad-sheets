@@ -31359,12 +31359,26 @@
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
+"E06641": {
+"executed": "12/17/2026",
+"org": "Engineering District 2-0",
+"prime": "The Markosky Engineering Group, Inc.",
+"status": "Executed",
+"type": "Legal Agreement PS"
+},
 "E06642": {
 "executed": "08/06/2026",
 "org": "Engineering District 2-0",
 "prime": "STV Incorporated",
 "status": "Executed",
 "type": "Legal Agreement OE"
+},
+"E06643": {
+"executed": "12/17/2026",
+"org": "Engineering District 2-0",
+"prime": "Michael Baker International, Inc.",
+"status": "Executed",
+"type": "Legal Agreement PS"
 },
 "E06644": {
 "executed": "10/05/2026",
@@ -31807,6 +31821,13 @@
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
+"E06802": {
+"executed": "12/17/2026",
+"org": "Engineering District 8-0",
+"prime": "CDR Maguire Inc.",
+"status": "Executed",
+"type": "Legal Agreement OE"
+},
 "E06805": {
 "executed": "11/10/2026",
 "org": "Bureau of Public Transportation",
@@ -31821,12 +31842,26 @@
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
+"E06821": {
+"executed": "12/17/2026",
+"org": "Bureau of Public Transportation",
+"prime": "WSP USA Inc",
+"status": "Executed",
+"type": "Legal Agreement OE"
+},
 "E06822": {
 "executed": "12/15/2026",
 "org": "Bureau of Public Transportation",
 "prime": "Michael Baker International, Inc.",
 "status": "Executed",
 "type": "Legal Agreement OE"
+},
+"E06830": {
+"executed": "12/17/2026",
+"org": "Engineering District 9-0",
+"prime": "Quinn Consulting Services, Inc.",
+"status": "Executed",
+"type": "Legal Agreement PS"
 },
 "L00003": {
 "executed": "03/27/2014",
@@ -37204,5 +37239,5 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"_read": "2026-12-16"
+"_read": "2026-12-17"
 }

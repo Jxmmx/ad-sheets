@@ -1,4 +1,4 @@
-AD SHEET T00334  (format 2, read 2026-12-14 by code from the ECMS guest copy)
+AD SHEET T00334  (format 2, read 2026-12-17 by code from the ECMS guest copy)
 OWNER: PTC  |  Pennsylvania Turnpike Commission
 TITLE: Construction Management for Roadway and Bridge Reconstruction from MP 316.19 to MP 319.44
 SERVICE: CI + CM + CONSTRUCTABILITY + SURVEY  |  TYPE: Open End  |  SOI DUE: 12/17/2026

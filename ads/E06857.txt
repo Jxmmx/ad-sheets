@@ -1,4 +1,4 @@
-AD SHEET E06857  (format 2, read 2026-12-14 by code from the ECMS guest copy)
+AD SHEET E06857  (format 2, read 2026-12-17 by code from the ECMS guest copy)
 OWNER: PennDOT  |  Engineering District 2-0
 TITLE: McKean County SR 346-538 Construction Inspection
 SERVICE: CI  |  TYPE: Project Specific  |  SOI DUE: 12/17/2026

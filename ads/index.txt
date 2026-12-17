@@ -1,4 +1,4 @@
-OPEN ADS, listed 2026-12-16
+OPEN ADS, listed 2026-12-17
 E06849 | SOI due 12/17/2026 | District Wide Open End Construction Inspection
 E06848 | SOI due 12/24/2026 | District Wide Open End Construction Inspection
 E06857 | SOI due 12/17/2026 | McKean County SR 346-538 Construction Inspection
@@ -9,4 +9,3 @@ T00336 | SOI due 12/22/2026 | In-Depth Inspection of the Allegheny, Tuscarora, K
 T00334 | SOI due 12/17/2026 | Construction Management for Roadway and Bridge Reconstruction from MP 316.19 to MP 319.44
 T00329 | SOI due 12/22/2026 | Design Services for Milepost 49 to 53 Total Reconstruction
 L00994 | SOI due 01/08/2027 | Sylvan Ave Trail MTF & East Ohio Street Safety & Streetscapes - CA/CI Services
-L01084 | SOI due 12/16/2026 | County Bridge 35 (Elkview Road) - Construction Administration and Construction Inspection
