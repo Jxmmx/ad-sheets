@@ -29385,6 +29385,13 @@
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
+"E06315": {
+"executed": "12/18/2026",
+"org": "Engineering District 12-0",
+"prime": "McCormick Taylor, Inc.",
+"status": "Executed",
+"type": "Legal Agreement OE"
+},
 "E06316": {
 "executed": "06/25/2025",
 "org": "Engineering District 8-0",
@@ -31692,6 +31699,13 @@
 "executed": "09/22/2026",
 "org": "Engineering District 5-0",
 "prime": "Greenman-Pedersen Inc",
+"status": "Executed",
+"type": "Legal Agreement PS"
+},
+"E06741": {
+"executed": "12/18/2026",
+"org": "Engineering District 8-0",
+"prime": "GFT Infrastructure, Inc.",
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
@@ -37239,5 +37253,5 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"_read": "2026-12-17"
+"_read": "2026-12-18"
 }
