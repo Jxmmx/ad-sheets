@@ -258,13 +258,6 @@
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
-"E00277": {
-"executed": "05/14/2003",
-"org": "Engineering District 12-0",
-"prime": "SAI Consulting Engineers, Inc.",
-"status": "Executed",
-"type": "Legal Agreement PS"
-},
 "E00279": {
 "executed": "08/14/2003",
 "org": "Engineering District 9-0",
@@ -510,13 +503,6 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"E00477": {
-"executed": "03/15/2004",
-"org": "Engineering District 12-0",
-"prime": "Sucevic, Piccolomini, & Kuchar Engineering, Inc.",
-"status": "Executed",
-"type": "Legal Agreement OE"
-},
 "E00478": {
 "executed": "03/15/2004",
 "org": "Engineering District 12-0",
@@ -689,13 +675,6 @@
 "executed": "04/01/2005",
 "org": "Engineering District 1-0",
 "prime": "TBE Group, Inc.",
-"status": "Executed",
-"type": "Legal Agreement OE"
-},
-"E00644": {
-"executed": "07/15/2005",
-"org": "Engineering District 12-0",
-"prime": "Earth, Inc.",
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
@@ -1025,13 +1004,6 @@
 "executed": "06/07/2006",
 "org": "Engineering District 1-0",
 "prime": "Urban Engineers, Inc.",
-"status": "Executed",
-"type": "Legal Agreement PS"
-},
-"E00851": {
-"executed": "03/14/2008",
-"org": "Engineering District 12-0",
-"prime": "Mackin Engineering Company d/b/a Mackin Engineers & Consultants",
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
@@ -2946,13 +2918,6 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"E01819": {
-"executed": "02/17/2010",
-"org": "Engineering District 2-0",
-"prime": "GFT Infrastructure, Inc.",
-"status": "Executed",
-"type": "Legal Agreement PS"
-},
 "E01823": {
 "executed": "08/26/2009",
 "org": "Engineering District 6-0",
@@ -3139,13 +3104,6 @@
 "executed": "03/19/2010",
 "org": "Engineering District 12-0",
 "prime": "HDR Engineering, Inc.",
-"status": "Executed",
-"type": "Legal Agreement OE"
-},
-"E01893": {
-"executed": "03/30/2010",
-"org": "Engineering District 12-0",
-"prime": "Michael Baker International, Inc.",
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
@@ -4136,13 +4094,6 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"E02172": {
-"executed": "04/30/2012",
-"org": "Engineering District 5-0",
-"prime": "McCormick Taylor, Inc.",
-"status": "Executed",
-"type": "Legal Agreement PS"
-},
 "E02178": {
 "executed": "11/24/2010",
 "org": "Engineering District 5-0",
@@ -4325,13 +4276,6 @@
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
-"E02214": {
-"executed": "03/04/2011",
-"org": "Engineering District 6-0",
-"prime": "AECOM Technical Services, Inc.",
-"status": "Executed",
-"type": "Legal Agreement OE"
-},
 "E02215": {
 "executed": "08/23/2011",
 "org": "Engineering District 12-0",
@@ -4507,13 +4451,6 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"E02267": {
-"executed": "07/08/2011",
-"org": "Engineering District 4-0",
-"prime": "KCI Technologies, Inc.",
-"status": "Executed",
-"type": "Legal Agreement OE"
-},
 "E02268": {
 "executed": "04/21/2011",
 "org": "Engineering District 11-0",
@@ -4661,13 +4598,6 @@
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
-"E02302": {
-"executed": "08/31/2011",
-"org": "Engineering District 12-0",
-"prime": "GFT Infrastructure, Inc.",
-"status": "Executed",
-"type": "Legal Agreement OE"
-},
 "E02303": {
 "executed": "03/23/2012",
 "org": "Engineering District 12-0",
@@ -4707,13 +4637,6 @@
 "executed": "11/09/2011",
 "org": "Engineering District 12-0",
 "prime": "Michael Baker International, Inc.",
-"status": "Executed",
-"type": "Legal Agreement OE"
-},
-"E02314": {
-"executed": "11/08/2011",
-"org": "Engineering District 12-0",
-"prime": "Sucevic, Piccolomini, & Kuchar Engineering, Inc.",
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
@@ -4885,24 +4808,10 @@
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
-"E02355": {
-"executed": "11/16/2011",
-"org": "Engineering District 2-0",
-"prime": "Burns Engineering, Inc.",
-"status": "Executed",
-"type": "Legal Agreement OE"
-},
 "E02356": {
 "executed": "10/06/2011",
 "org": "Bureau of Design and Delivery",
 "prime": "GFT Infrastructure, Inc.",
-"status": "Executed",
-"type": "Legal Agreement OE"
-},
-"E02357": {
-"executed": "10/19/2011",
-"org": "Bureau of Design and Delivery",
-"prime": "Michael Baker International, Inc.",
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
@@ -5172,13 +5081,6 @@
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
-"E02420": {
-"executed": "12/15/2011",
-"org": "Engineering District 4-0",
-"prime": "CHA Consulting, Inc.",
-"status": "Executed",
-"type": "Legal Agreement OE"
-},
 "E02421": {
 "executed": "11/18/2011",
 "org": "Engineering District 10-0",
@@ -5225,13 +5127,6 @@
 "executed": "10/27/2011",
 "org": "Engineering District 10-0",
 "prime": "Arrow Land Solutions, LLC",
-"status": "Executed",
-"type": "Legal Agreement OE"
-},
-"E02428": {
-"executed": "12/02/2011",
-"org": "Engineering District 10-0",
-"prime": "GAI Consultants, Inc.",
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
@@ -7117,13 +7012,6 @@
 "prime": "Arrow Land Solutions, LLC",
 "status": "Executed",
 "type": "Legal Agreement OE"
-},
-"E02775": {
-"executed": "01/08/2013",
-"org": "Engineering District 5-0",
-"prime": "GFT Infrastructure, Inc.",
-"status": "Executed",
-"type": "Legal Agreement PS"
 },
 "E02776": {
 "executed": "02/21/2013",
@@ -9507,13 +9395,6 @@
 },
 "E03202": {
 "executed": "05/07/2014",
-"org": "Engineering District 8-0",
-"prime": "Erdman, Anthony, Associates, Inc.",
-"status": "Executed",
-"type": "Legal Agreement PS"
-},
-"E03203": {
-"executed": "06/11/2014",
 "org": "Engineering District 8-0",
 "prime": "Erdman, Anthony, Associates, Inc.",
 "status": "Executed",
@@ -31905,31 +31786,10 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"L00007": {
-"executed": "04/15/2014",
-"org": "Snyder Township",
-"prime": "CDI-Infrastructure, LLC d/b/a L. R. Kimball",
-"status": "Executed",
-"type": "Legal Agreement PS"
-},
-"L00009": {
-"executed": "06/19/2014",
-"org": "Altoona Blair County Development Corporation",
-"prime": "P. Joseph Lehman, Inc., Consulting Engineers",
-"status": "Executed",
-"type": "Legal Agreement PS"
-},
 "L00010": {
 "executed": "07/21/2014",
 "org": "York County Board of Commissioners",
 "prime": "C.S. Davidson, Inc.",
-"status": "Executed",
-"type": "Legal Agreement PS"
-},
-"L00011": {
-"executed": "06/27/2014",
-"org": "Rails to Trails of Central Pennsylvania, Inc.",
-"prime": "Keller Engineers, Inc.",
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
@@ -32108,13 +31968,6 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"L00044": {
-"executed": "02/24/2015",
-"org": "Altoona Blair County Development Corporation",
-"prime": "Keller Engineers, Inc.",
-"status": "Executed",
-"type": "Legal Agreement PS"
-},
 "L00045": {
 "executed": "02/02/2016",
 "org": "Borough of Coraopolis",
@@ -32168,13 +32021,6 @@
 "executed": "10/22/2015",
 "org": "Borough of Youngwood",
 "prime": "Pennoni Associates Incorporated",
-"status": "Executed",
-"type": "Legal Agreement PS"
-},
-"L00055": {
-"executed": "04/02/2015",
-"org": "County of Franklin",
-"prime": "TRC Engineers, Inc.",
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
@@ -37253,5 +37099,5 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"_read": "2026-12-19"
+"_read": "2026-12-20"
 }
