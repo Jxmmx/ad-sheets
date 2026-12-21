@@ -1,6 +1,7 @@
-OPEN ADS, listed 2026-12-20
+OPEN ADS, listed 2026-12-21
 E06848 | SOI due 12/24/2026 | District Wide Open End Construction Inspection
 E06840 | SOI due 01/21/2027 | RATS Rapid Deployment Projects
+E06888 | SOI due 01/07/2027 | CI for SR 2007 SIP (115434)
 T00336 | SOI due 12/22/2026 | In-Depth Inspection of the Allegheny, Tuscarora, Kittatinny, Blue Mountain and Lehigh Tunnels 27-28
 T00329 | SOI due 12/22/2026 | Design Services for Milepost 49 to 53 Total Reconstruction
 L00994 | SOI due 01/08/2027 | Sylvan Ave Trail MTF & East Ohio Street Safety & Streetscapes - CA/CI Services
