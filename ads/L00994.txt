@@ -1,4 +1,4 @@
-AD SHEET L00994  (format 2, read 2026-12-19 by code from the ECMS guest copy)
+AD SHEET L00994  (format 2, read 2026-12-22 by code from the ECMS guest copy)
 OWNER: Municipal  |  003057 - City of Pittsburgh
 TITLE: Sylvan Ave Trail MTF & East Ohio Street Safety & Streetscapes - CA/CI Services
 SERVICE: CI  |  TYPE: Project Specific  |  SOI DUE: 01/08/2027
