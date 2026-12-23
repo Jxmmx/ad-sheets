@@ -31478,6 +31478,13 @@
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
+"E06696": {
+"executed": "12/22/2026",
+"org": "Engineering District 12-0",
+"prime": "PRIME AE Group, Inc",
+"status": "Executed",
+"type": "Legal Agreement OE"
+},
 "E06699": {
 "executed": "08/13/2026",
 "org": "Engineering District 2-0",
@@ -31677,6 +31684,13 @@
 "E06778": {
 "executed": "12/16/2026",
 "org": "Engineering District 4-0",
+"prime": "Rummel, Klepper & Kahl, LLP",
+"status": "Executed",
+"type": "Legal Agreement PS"
+},
+"E06781": {
+"executed": "12/22/2026",
+"org": "Engineering District 8-0",
 "prime": "Rummel, Klepper & Kahl, LLP",
 "status": "Executed",
 "type": "Legal Agreement PS"
@@ -37029,6 +37043,13 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
+"L01079": {
+"executed": "12/23/2026",
+"org": "Washington County",
+"prime": "Mackin Engineering Company d/b/a Mackin Engineers & Consultants",
+"status": "Executed",
+"type": "Legal Agreement PS"
+},
 "L01080": {
 "executed": "09/25/2026",
 "org": "Newport Borough",
@@ -37106,5 +37127,5 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"_read": "2026-12-22"
+"_read": "2026-12-23"
 }
