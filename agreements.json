@@ -31366,6 +31366,13 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
+"E06666": {
+"executed": "12/23/2026",
+"org": "Engineering District 11-0",
+"prime": "HDR Engineering, Inc.",
+"status": "Executed",
+"type": "Legal Agreement PS"
+},
 "E06668": {
 "executed": "07/13/2026",
 "org": "Engineering District 2-0",
@@ -31750,6 +31757,20 @@
 "prime": "SAI Consulting Engineers, Inc.",
 "status": "Executed",
 "type": "Legal Agreement OE"
+},
+"E06813": {
+"executed": "12/23/2026",
+"org": "Engineering District 10-0",
+"prime": "CDR Maguire Inc.",
+"status": "Executed",
+"type": "Legal Agreement PS"
+},
+"E06814": {
+"executed": "12/23/2026",
+"org": "Engineering District 10-0",
+"prime": "GFT Infrastructure, Inc.",
+"status": "Executed",
+"type": "Legal Agreement PS"
 },
 "E06821": {
 "executed": "12/17/2026",
@@ -37127,5 +37148,5 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"_read": "2026-12-23"
+"_read": "2026-12-24"
 }
