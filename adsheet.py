@@ -42,6 +42,28 @@ def sr_spellings(sr, section):
     return exact, route
 
 
+_SHORT = {"Street": "St", "Avenue": "Ave", "Road": "Rd", "Boulevard": "Blvd", "Drive": "Dr", "Lane": "Ln",
+          "Highway": "Hwy", "Parkway": "Pkwy", "Pike": "Pike"}
+
+
+def street_spellings(name, title):
+    """'East Ohio Street' -> also 'East Ohio St', 'E. Ohio St' and so on, when it is a street the ad is named
+    for. A cross street is only given as written."""
+    w = plain(name).split()
+    core = [x for x in w[:-1] if x not in ("North", "South", "East", "West")]
+    if not core or w[-1] not in _SHORT or not re.search(rf"\b{re.escape(' '.join(core))}\b", plain(title), re.I):
+        return [plain(name)]
+    heads = [" ".join(w[:-1])]
+    if w[0] in ("North", "South", "East", "West"):
+        heads += [w[0][0] + ". " + " ".join(w[1:-1]), w[0][0] + " " + " ".join(w[1:-1])]
+    out = []
+    for h in heads:
+        for kind in (w[-1], _SHORT[w[-1]]):
+            if f"{h} {kind}" not in out:
+                out.append(f"{h} {kind}")
+    return out
+
+
 def structure_spellings(name):
     """'County Bridge 196' -> also 'Bridge 196', 'CB 196'. 'NB-733' -> also 'NB 733', 'NB733'."""
     name = plain(name)
@@ -110,7 +132,9 @@ def sheet(ad, reg=None, prime_note=None, extra=None):
                 and not re.search(r"construction (management|inspection)", title)):
         L.append("NOT A CI OR CM AD: the title does not read as construction inspection or construction management.")
     L.append(f"DESIGN-BUILD: {'yes, the ad mentions it' if ad.get('design_build_mentioned') else 'no'}")
-    L.append("PROJECTS:" + ("" if named else " none named. Open-end ad: projects come later by work order."))
+    # "Nothing to search" makes the agent answer No Conflict, so it is only for a true open-end ad with no parts.
+    unread = not named and ("specific" in plain(ad.get("agreement_type")).lower() or any(p.get("from_text") for p in parts))
+    L.append("PROJECTS:" + ("" if named or unread else " none named. Open-end ad: projects come later by work order."))
     strong, sr_exact, weak, design = [], [], [], []
 
     def add(lst, v):
@@ -119,10 +143,12 @@ def sheet(ad, reg=None, prime_note=None, extra=None):
             lst.append(v)
 
     for i, p in enumerate(parts, 1):
-        if not named:
+        if not named and not unread:
             break
         label = plain(p.get("label")) or f"Project {i}"
         bits = [] if label.startswith("MPMS") else [label]
+        if (p.get("from_text") or unread) and p.get("name"):
+            bits.append('"' + plain(p["name"]) + '"')
         if p.get("county"):
             bits.append(plain(p["county"]))
         sr, sec = (p.get("sr") or "").strip(), (p.get("section") or "").strip()
@@ -159,7 +185,8 @@ def sheet(ad, reg=None, prime_note=None, extra=None):
             for e in sr_spellings(m.group(1), sec)[0]:
                 add(sr_exact, e)
         for r in p.get("roads") or []:
-            add(weak, r)
+            for v in street_spellings(r, f"{p.get('name')} {ad.get('title')}") if p.get("from_text") else [r]:
+                add(weak, v)
         for t in p.get("townships") or []:
             add(weak, t + " Township")
     for s in ad.get("structures") or []:
@@ -176,7 +203,10 @@ def sheet(ad, reg=None, prime_note=None, extra=None):
     if ad.get("designer_quote"):
         L.append('DESIGNER LINE IN THE AD: "' + plain(ad["designer_quote"])[:400] + '"')
     L.append("SEARCH LIST. Search each term as an exact phrase, in file names and file contents."
-             + ("" if strong or design or sr_exact or mp_terms or weak else " Nothing to search: the ad names no project."))
+             + ("" if strong or design or sr_exact or mp_terms or weak or unread else " Nothing to search: the ad names no project."))
+    if unread and not (strong or design or sr_exact or mp_terms or weak):
+        L.append("  THE CODE FOUND NO TERM IN THIS AD, BUT THE AD IS FOR A PROJECT. This sheet cannot support No Conflict. "
+                 "Answer Potential Conflict: a person must read the ad and search by hand.")
     if strong or design:
         L.append("  A numbers (a hit ties a file to this ad): " + "  ".join(f'"{t}"' for t in strong + design))
     if sr_exact:

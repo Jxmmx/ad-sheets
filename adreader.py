@@ -81,6 +81,45 @@ def _townships(block: str) -> list[str]:
     return _uniq(out)
 
 
+# Street names in running text. Used only when an ad leaves its location table blank.
+_STREETS = re.compile(r"\b((?:[NSEW]\. )?(?:[A-Z][a-z]+ ){1,3})"
+                      r"(Street|Avenue|Road|Pike|Boulevard|Drive|Lane|Highway|Parkway)\b")
+_NOT_NAMES = {"The", "From", "To", "On", "Along", "At", "And", "Of", "In", "Between", "Near", "Provide", "Extend",
+              "Districtwide", "Various", "Countywide", "State", "Interstate"}
+_FULL_DIR = {"N.": "North", "S.": "South", "E.": "East", "W.": "West"}
+_COMMON = {"North", "South", "East", "West", "Main", "Market", "High", "Front", "Church", "State", "Center",
+           "Water", "Park", "Mill", "First", "Second", "Third", "Fourth", "Fifth", "Railroad", "School"}
+
+
+def _streets(text: str, title: str) -> list[str]:
+    """Named streets. A one-word common name (East Street, Main Street) is in half of all files, so it is
+    kept only when the ad's own title or part name uses it."""
+    out = []
+    for words, kind in _STREETS.findall(text):
+        w = [_FULL_DIR.get(x, x) for x in words.split()]
+        while w and w[0] in _NOT_NAMES:
+            w.pop(0)
+        if w and not (len(w) == 1 and w[0] in _COMMON and not re.search(rf"\b{w[0]} {kind}\b", title)):
+            out.append(" ".join(w + [kind]))
+    return _uniq(out)
+
+
+def _from_text(part: dict, title: str, ad_title: str) -> None:
+    """The location table is blank ("No records found." or "--/--"): take the route, section, project number
+    and streets from the part name, the description and the ad title. Seen in E06888 and L00994."""
+    head = part["name"] + " \n " + title
+    text = head + " \n " + part["description"]
+    part["from_text"] = True
+    if not part["mpms"] and not part["child_mpms"]:
+        part["mpms"] = _uniq(re.findall(r"\((\d{5,6})\)", head))
+    route = r"\b(?:SR|S\.R\.|State Route)\s*0*(\d{1,4})"
+    m = (re.search(route + r",?\s*(?:Section|Sec\.?)\s*([A-Z0-9]{2,5})\b", text, re.I)
+         or re.search(route + r"\s*[-/]\s*([A-Z0-9]{2,5})\b", text) or re.search(route + r"\b()", head, re.I))
+    if m and m.group(1).strip("0"):             # SR0000 means districtwide, not a route
+        part["sr"], part["section"] = m.group(1), m.group(2).upper()
+    part["roads"] = _uniq(part["roads"] + _streets(text, head + " " + ad_title))
+
+
 def _part_blocks(body: str):
     marks = list(re.finditer(r"^\s*Part (\d+)\s*$", body, re.M))
     for i, m in enumerate(marks):
@@ -93,11 +132,11 @@ def _parse_part(no: str, block: str) -> dict:
     if stop:
         block = block[: stop.start()]
     county = sr = section = ""
-    loc = re.search(r"State Route/Section\s*\n\s*(.+?)\s*\n\s*(\S+)\s*\n", block)
+    loc = re.search(r"(?:State )?Route/Section\s*\n\s*(.+?)\s*\n\s*(\S+)\s*\n", block)
     if loc:
         county = loc.group(1).strip()
         if "/" in loc.group(2):
-            sr, section = loc.group(2).split("/", 1)
+            sr, section = (v if re.search(r"\w", v) else "" for v in loc.group(2).split("/", 1))   # "--/--" is blank
     name = re.search(r"^Part Name:\s*(.*)$", block, re.M)
     desc = re.search(r"^Project Description:\s*(.*?)(?=^Anticipated NTP|^Project Time|\Z)", block, re.M | re.S)
     desc_text = " ".join(desc.group(1).split()) if desc else ""
@@ -131,7 +170,7 @@ def _parse_part(no: str, block: str) -> dict:
 
 def _designer(text: str) -> tuple[list[dict], str]:
     """Returns (rows, quote). Each row ties an MPMS (or '' for all parts) to who designed it."""
-    m = re.search(r"^(Design work .*?)(?=^All questions and answers|^Questions and Responses|\Z)", text, re.M | re.S)
+    m = re.search(r"^(Design (?:work |for (?:this|these|the) projects? (?:was|were|is|has been|is being) (?:performed|prepared|completed|done|provided)\b).*?)(?=^All questions and answers|^Questions and Responses|\Z)", text, re.M | re.S)
     if not m:
         s = re.search(r"[^.\n]*\bdesigner\b[^.]*\.", text, re.I)
         if s:
@@ -158,6 +197,8 @@ def _designer(text: str) -> tuple[list[dict], str]:
             rows.append({"mpms": mp.group(1) if mp else "", "kind": "in-house", "agreements": [], "quote": ln})
         elif "municipal" in low:
             rows.append({"mpms": mp.group(1) if mp else "", "kind": "municipal", "agreements": [], "quote": ln})
+    if not rows:                                # "performed through open end City design contracts"
+        rows.append({"mpms": "", "kind": "not named", "agreements": [], "quote": " ".join(quote.split())})
     return rows, quote
 
 
@@ -217,6 +258,16 @@ def read_ad(data: bytes, filename: str = "") -> dict:
     scope = body[: body_end.start()] if body_end else body
 
     parts = [_parse_part(no, blk) for no, blk in _part_blocks(body)]
+    blank = [p for p in parts if not p["sr"]]
+    for p in blank:
+        _from_text(p, agr_title if len(parts) == 1 else "", agr_title)
+    if len(parts) > 1:                          # a street only the title names belongs to no one part: keep it on all
+        known = {r for p in parts for r in p["roads"]}
+        for p in blank:
+            p["roads"] += [r for r in _streets(agr_title, agr_title) if r not in known]
+    if blank:
+        warnings.append(f"The ad's location table is blank for {', '.join(p['label'] for p in blank)}. Numbers, route and "
+                        "streets were taken from the part name, description and title. Check them.")
     if not parts:
         # Quirk seen in E06804: projects are listed under Special Comments, with no Part lines.
         for ln in special.splitlines():
