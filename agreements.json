@@ -37113,6 +37113,13 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
+"L01097": {
+"executed": "12/29/2026",
+"org": "County of Montgomery",
+"prime": "Rummel, Klepper & Kahl, LLP",
+"status": "Executed",
+"type": "Legal Agreement PS"
+},
 "L01098": {
 "executed": "12/09/2026",
 "org": "Borough of Green Tree",
@@ -37148,5 +37155,5 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"_read": "2026-12-28"
+"_read": "2026-12-29"
 }
