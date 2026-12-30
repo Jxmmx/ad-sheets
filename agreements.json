@@ -31744,6 +31744,13 @@
 "status": "Executed",
 "type": "Legal Agreement OE"
 },
+"E06803": {
+"executed": "12/30/2026",
+"org": "Engineering District 8-0",
+"prime": "Rummel, Klepper & Kahl, LLP",
+"status": "Executed",
+"type": "Legal Agreement OE"
+},
 "E06805": {
 "executed": "11/10/2026",
 "org": "Bureau of Public Transportation",
@@ -37155,5 +37162,5 @@
 "status": "Executed",
 "type": "Legal Agreement PS"
 },
-"_read": "2026-12-29"
+"_read": "2026-12-30"
 }
